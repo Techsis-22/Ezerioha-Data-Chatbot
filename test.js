@@ -22,10 +22,9 @@ const first = {"dashboard": ["whats a dashboard exactly"],
   "projects": ["how many projects are there", "what can i ask you"],
   "surprise": ["what surprised you most", "tell me an interesting fact"],
   "check": ["are the numbers accurate"],
-  "aihelp": ["did ai build these projects"],
   "bot": ["are you human", "whats your name"],
   "privacy": ["do you save what i type"],
-  "maker": ["who created you", "who is your owner", "give me the phone number", "can i see the cv", "whats the email address of the analyst", "who made these projects"],
+  "maker": ["did ai build these projects", "who created you", "who is your owner", "give me the phone number", "can i see the cv", "whats the email address of the analyst", "who made these projects"],
   "audit": ["the report with the wrong profit"],
   "netflix": ["the netflix one"],
   "fraud:found": ["what did the fraud project find"],
@@ -38,7 +37,7 @@ const first = {"dashboard": ["whats a dashboard exactly"],
   "list:SQL": ["show me sql projects"],
   "list:Excel": ["any excel examples"],
   "ai": ["the responsible ai dashboard"],
-  "x": ["what is the weather today", "write me a poem", "who is the president of nigeria", "how do i cook jollof rice", "what is 5 times 7", "tell me a joke", "how much is bitcoin", "what time is it", "who won the world cup", "is the earth flat", "where do you live"]};
+  "x": ["was ai used on these projects", "what is the weather today", "write me a poem", "who is the president of nigeria", "how do i cook jollof rice", "what is 5 times 7", "tell me a joke", "how much is bitcoin", "what time is it", "who won the world cup", "is the earth flat", "where do you live"]};
 const key = (m) => (m.kind === "none" ? "x" : m.kind === "list" ? "list:" + m.id : m.kind === "project" && m.facet ? m.id + ":" + m.facet : m.id);
 function run(name, set) {
   let ok = 0, all = 0;

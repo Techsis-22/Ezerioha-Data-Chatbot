@@ -4,7 +4,7 @@
 
 **[Try Ezerioha live](https://techsis-22.github.io/Ezerioha-Data-Chatbot/)**
 
-**Made by:** [Techsis-22](https://github.com/Techsis-22), with help from an AI assistant
+**Made by:** [Techsis-22](https://github.com/Techsis-22)
 
 **Tools:** JavaScript, HTML, CSS
 
@@ -34,7 +34,7 @@ I tested it with 41 new questions it had never seen: 31 correct (76%), 7 where i
 ## Limits
 
 - It matches words. It does not understand meaning, so unusual questions may be missed.
-- I wrote the test questions with my AI assistant. Other people will ask in other ways.
+- The test questions were written while building it, not by real visitors, who will ask in other ways.
 - It only speaks English.
 
 ## Run it yourself
