@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+<title>Ezerioha, the data chatbot</title>
+<meta name="description" content="A simple chatbot that explains 18 data projects and common data words in plain English.">
+<meta property="og:title" content="Ezerioha, the data chatbot">
+<meta property="og:description" content="Ask about 18 data projects, or a data word you would like explained.">
+<meta name="theme-color" content="#0b4a40">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="ground">
+  <div class="who">
+    <h1>Ezerioha</h1>
+    <p class="role">The data chatbot</p>
+    <p class="line">What the numbers say, layer by layer, in plain words.</p>
+  </div>
+  <svg class="strata" viewBox="0 0 400 420" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path class="s1" d="M0 70C70 38 130 40 200 66S330 104 400 58V420H0Z"/>
+    <path class="s2" d="M0 142C80 112 140 122 210 146S330 172 400 128V420H0Z"/>
+    <path class="s3" d="M0 196C90 178 150 176 220 204S340 226 400 190V420H0Z"/>
+    <path class="s4" d="M0 268C70 236 150 246 220 270S340 300 400 256V420H0Z"/>
+    <path class="s5" d="M0 330C90 312 160 306 230 334S350 352 400 322V420H0Z"/>
+  </svg>
+</header>
+<main>
+  <div id="log" class="log" role="log" aria-live="polite" aria-label="Conversation" tabindex="0"></div>
+  <form id="ask" class="ask" autocomplete="off">
+    <label for="q">Your question</label>
+    <div class="row">
+      <input id="q" type="text" maxlength="300" placeholder="What is a dashboard?" enterkeyhint="send">
+      <button type="submit">Ask</button>
+    </div>
+    <p class="note">Answers are prepared in advance from project notes. Your questions stay in your browser.</p>
+  </form>
+  <noscript><p class="nojs">This chat needs JavaScript. Please turn it on in your browser settings.</p></noscript>
+</main>
+<script src="knowledge.js"></script>
+<script src="brain.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
